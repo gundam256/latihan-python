@@ -1,0 +1,2 @@
+# Jalankan perintah ini secara otomatis:
+pip freeze > requirements.txt
